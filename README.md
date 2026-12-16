@@ -16,3 +16,6 @@ Pour une mise à jour des fichiers, augmentez la version de CACHE dans sw.js et 
 
 ## Version 2 – Restauration
 Nouvel onglet : 15 adresses, filtres par journée et type, favoris et liens vers cartes / menus. Les données sont disponibles hors connexion. Pour mettre à jour un dépôt qui contient déjà la version publique à sa racine, remplacez index.html, app.js, style.css, sw.js, README.md et ajoutez food.js. Ne publiez pas l’ancienne version privée.
+
+## Version 3 — Fiches de découverte
+30 fiches internes accessibles depuis chaque étape, avec histoire, anecdotes, détails à observer, carte et sources. Liens directs par étape, navigation précédente/suivante et retour au programme. Données disponibles hors connexion après mise à jour du service worker. Pour publier : importez tout le contenu décompressé à la racine du dépôt. La version publique préserve les notes, favoris et cases cochées déjà enregistrées.
