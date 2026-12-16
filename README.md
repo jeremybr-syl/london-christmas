@@ -41,3 +41,6 @@ Grève suspendue et programme des 24, 26 et 27 décembre vérifiés. Le PDF comm
 ### V6 — Mode nuit
 
 Mode sombre sur tous les onglets et fiches. Le thème suit initialement le réglage de l’appareil ; le bouton lune/soleil mémorise le choix localement. Fonctionne hors connexion. Contenu, PDF corrigé de la V5.1, notes et favoris conservés.
+
+### V7 — Mes lieux
+Ajout, modification, déplacement, suppression et cases de visite des lieux personnalisés depuis le programme et l'onglet Mes lieux. Une photo compressée par lieu, stockage local limité à environ 2,1 millions de caractères (100 lieux maximum). Masquage et restauration des étapes initiales. L'export JSON inclut photos, notes, favoris, réservations, cases et étapes masquées ; l'import remplace les données locales après confirmation. Aucune synchronisation automatique, aucun envoi à GitHub. Les exports contiennent des données personnelles et doivent être partagés avec précaution.
