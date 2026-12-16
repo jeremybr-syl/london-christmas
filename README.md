@@ -19,3 +19,17 @@ Nouvel onglet : 15 adresses, filtres par journée et type, favoris et liens vers
 
 ## Version 3 — Fiches de découverte
 30 fiches internes accessibles depuis chaque étape, avec histoire, anecdotes, détails à observer, carte et sources. Liens directs par étape, navigation précédente/suivante et retour au programme. Données disponibles hors connexion après mise à jour du service worker. Pour publier : importez tout le contenu décompressé à la racine du dépôt. La version publique préserve les notes, favoris et cases cochées déjà enregistrées.
+
+## Version 4 – Design éditorial
+Nouvelle identité bleu nuit, blanc chaud et rouge brique ; couverture et dix visuels d’ambiance générés par IA (non documentaires) optimisés WebP. Police DM Sans et Space Grotesk locales sous OFL. Navigation inférieure sur smartphone. Les 30 fiches, menus, favoris, notes et réservations sont conservés. Version de cache mise à jour. Pour publier, importez le contenu de cette archive à la racine du dépôt.
+
+### Visuels
+Deux images créées avec l'outil intégré de génération d'images, puis encodées en WebP sans modification de leur composition :
+- assets/london-cover-v4.webp : photographie d'ambiance éditoriale de Westminster et Big Ben depuis la Tamise, à l'heure bleue en décembre, reflets chauds et lumières festives, cadrage paysage avec zone sombre à gauche, sans texte.
+- assets/london-days-v4.webp : planche d'ambiance photographique de dix quartiers londoniens en grille uniforme 2 × 5, Bayswater, Natural History Museum, LEGO Leicester Square, Windsor, Camden, Tower Bridge, Notting Hill, Regent Street, Greenwich et Little Venice ; même traitement cinématographique hivernal, sans texte.
+Les images sont des illustrations synthétiques, pas des photographies documentaires ; elles ne prédisent ni la neige ni la météo du séjour.
+
+
+### V5 — Briques & cinéma
+
+Nouvel onglet cinéma et 14 lieux documentés, filtres par date, liens cartographiques et sources, suggestions dans le programme, excursion Warner Bros. facultative selon disponibilité. Les images restent des illustrations d’ambiance et le PDF original n’a pas été modifié.

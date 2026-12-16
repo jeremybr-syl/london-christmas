@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "Londres — Un Noël en briques",
-  "short_name": "Londres LEGO",
-  "description": "Votre carnet de voyage du 19 au 28 décembre 2026",
+  "name": "Londres — Briques & cinéma",
+  "short_name": "Londres 2026",
+  "description": "LEGO, cinéma et Noël : carnet du 19 au 28 décembre 2026",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f7f8f4",
-  "theme_color": "#183d3c",
+  "background_color": "#f4f3ef",
+  "theme_color": "#14283b",
   "icons": [
     {
       "src": "assets/icon-192.png",
