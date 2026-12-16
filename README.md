@@ -13,3 +13,6 @@ Exemple de carnet de voyage pour la période du 19 au 28 décembre 2026. Aucune 
 Les horaires sont indicatifs. Les liens externes nécessitent Internet. Notes et étapes sont stockées uniquement sur l’appareil. Aucun compte n’est nécessaire.
 
 Pour une mise à jour des fichiers, augmentez la version de CACHE dans sw.js et republiez.
+
+## Version 2 – Restauration
+Nouvel onglet : 15 adresses, filtres par journée et type, favoris et liens vers cartes / menus. Les données sont disponibles hors connexion. Pour mettre à jour un dépôt qui contient déjà la version publique à sa racine, remplacez index.html, app.js, style.css, sw.js, README.md et ajoutez food.js. Ne publiez pas l’ancienne version privée.
