@@ -11,7 +11,7 @@ const bookingItems=[
  ["musee","20 déc.","Natural History Museum","Billet gratuit ; réserver un créneau si possible, les autres musées de South Kensington restent une alternative.","Voir les billets","https://www.nhm.ac.uk/visit.html"],
  ["lift","21 déc. / option","Lift 109 à Battersea","Montez dans la cheminée de la centrale pour profiter de la vue. Activité optionnelle, à réserver si elle vous tente.","Voir les créneaux","https://lift109.co.uk/"],
  ["westend","Soirée libre / option","Comédie musicale","Choisissez une représentation dans le West End, si vous avez envie d'ajouter un spectacle.","Voir les spectacles","https://officiallondontheatre.com/"],
- ["tfl","Avant le départ","Vérifier le transport","Vérifiez la grève annoncée du 19 au 20, l’arrivée et les correspondances les 24–28 décembre.","État des lignes","https://tfl.gov.uk/status-updates/"]
+ ["tfl","Avant le départ","Vérifier le transport","Vérifiez les services TfL à l’arrivée et vos correspondances les 24–28 décembre.","État des lignes","https://tfl.gov.uk/status-updates/"]
 ];
 const $=s=>document.querySelector(s), view=$("#view"), nav=$("#nav");
 const e=s=>String(s??"").replace(/[&<>"']/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[x]));

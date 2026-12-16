@@ -33,3 +33,11 @@ Les images sont des illustrations synthétiques, pas des photographies documenta
 ### V5 — Briques & cinéma
 
 Nouvel onglet cinéma et 14 lieux documentés, filtres par date, liens cartographiques et sources, suggestions dans le programme, excursion Warner Bros. facultative selon disponibilité. Les images restent des illustrations d’ambiance et le PDF original n’a pas été modifié.
+
+### V5.1 — Horaires de Noël
+
+Grève suspendue et programme des 24, 26 et 27 décembre vérifiés. Le PDF commence par un erratum. Cache actualisé sans changement de la clé des notes et favoris.
+
+### V6 — Mode nuit
+
+Mode sombre sur tous les onglets et fiches. Le thème suit initialement le réglage de l’appareil ; le bouton lune/soleil mémorise le choix localement. Fonctionne hors connexion. Contenu, PDF corrigé de la V5.1, notes et favoris conservés.

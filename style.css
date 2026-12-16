@@ -64,3 +64,50 @@ dialog{max-width:min(95vw,500px);border:1px solid var(--line);border-radius:16px
 @media(max-width:1000px){.film-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cinema-day{align-items:flex-start;flex-direction:column}}
 @media(max-width:760px){.nav-short{font-size:.64rem;letter-spacing:-.02em}.icon-cinema{width:21px;height:16px;border:1.7px solid currentColor;border-radius:2px;margin-top:5px}.icon-cinema:before{content:"";position:absolute;left:-1.7px;right:-1.7px;top:-5px;height:5px;border:1.7px solid currentColor;background:repeating-linear-gradient(120deg,transparent 0 4px,currentColor 4px 5px,transparent 5px 8px);transform:rotate(-8deg);transform-origin:left bottom}.icon-cinema:after{content:"";position:absolute;left:8px;top:5px;border-left:5px solid currentColor;border-top:3px solid transparent;border-bottom:3px solid transparent}.cinema-filter{flex-direction:column;align-items:stretch}.film-grid{grid-template-columns:minmax(0,1fr);gap:15px}.film-content{padding:17px}.cinema-extra{flex-direction:column;align-items:stretch}.cinema-day button{white-space:normal;width:100%}.film-links .primary,.film-programme button{min-height:44px}}
 @media(max-width:360px){.nav-short{font-size:.58rem}}
+
+/* Mode nuit — une palette nocturne, sans inversion des illustrations */
+:root{color-scheme:light}
+.theme-toggle{display:inline-grid;place-items:center;min-height:44px;width:44px;flex:none;border:1px solid #dbe0e2;border-radius:9px;background:#fff;color:var(--ink);transition:background .15s,color .15s}
+.theme-toggle:hover{background:var(--blue-pale)}
+.theme-icon{display:block;width:19px;height:19px;border-radius:50%;box-shadow:-5px 3px 0 0 currentColor;transform:translate(3px,-2px)}
+.pdf-short{display:none}
+html[data-theme="dark"]{color-scheme:dark;--ink:#eef3f8;--muted:#a9bac9;--paper:#0e1721;--white:#182633;--line:#344655;--accent:#ffad91;--accent-dark:#ffc1ab;--accent-pale:#382a30;--blue-pale:#253948;--green:#76cbaa;--green-pale:#1b3a34;--shadow:0 12px 35px #00000028;--night-raised:#20313f;--night-navy:#243b50;--night-input:#111e2a;--night-button:#e9a187;--night-button-text:#192331}
+html[data-theme="dark"] .topbar,html[data-theme="dark"] .topbar nav,html[data-theme="dark"] .day-panel,html[data-theme="dark"] .story-page,html[data-theme="dark"] .activity,html[data-theme="dark"] .date-button,html[data-theme="dark"] :is(.panel,.route,.booking,.food-card,.film-card,.food-filters,dialog){background:var(--white);border-color:var(--line)}
+html[data-theme="dark"] .nav-button{color:var(--muted)}
+html[data-theme="dark"] .nav-button:hover{background:var(--night-raised);color:var(--ink)}
+html[data-theme="dark"] .nav-button.active{color:var(--accent)}
+html[data-theme="dark"] :is(.secondary,.pdf-link,.theme-toggle,.food-fav){background:var(--night-raised);color:var(--ink);border-color:#42596b}
+html[data-theme="dark"] .food-fav{color:var(--accent)}
+html[data-theme="dark"] :is(.secondary,.pdf-link,.theme-toggle):hover{background:#304858;border-color:#7892a6}
+html[data-theme="dark"] .primary{background:var(--night-button);color:var(--night-button-text)}
+html[data-theme="dark"] .primary:hover{background:#ffc0a8}
+html[data-theme="dark"] .theme-icon{width:24px;height:24px;transform:none;box-shadow:none;background:none;border:0;border-radius:0;display:grid;place-items:center}
+html[data-theme="dark"] .theme-icon:before{content:"☀";font:24px/1 system-ui,sans-serif;color:var(--accent)}
+html[data-theme="dark"] :is(.date-button.active,.food-chip.active){background:var(--night-navy);border-color:#7392ac;color:#fff}
+html[data-theme="dark"] .date-button:hover{border-color:#7892a6}
+html[data-theme="dark"] .booking.done{background:var(--green-pale)}
+html[data-theme="dark"] :is(.activity p,.story-body p){color:#c3d0db}
+html[data-theme="dark"] :is(.discover-link,.map-pickers button,.food-chip,.story-plan,.film-tip,.cinema-day){background:var(--night-raised);border-color:var(--line)}
+html[data-theme="dark"] :is(.discover-link,.map-pickers button):hover{background:var(--blue-pale);border-color:#7892a6}
+html[data-theme="dark"] .cinema-day{border-left-color:var(--accent)}
+html[data-theme="dark"] .cinema-extra{background:var(--blue-pale)}
+html[data-theme="dark"] .film-label{color:var(--accent)}
+html[data-theme="dark"] :is(.notes textarea,.food-filters select,.cinema-filter select,.tick){background:var(--night-input);border-color:#536b7d;color:var(--ink)}
+html[data-theme="dark"] .notes textarea::placeholder{color:#8da2b4}
+html[data-theme="dark"] .tick:checked{background:var(--green);border-color:var(--green)}
+html[data-theme="dark"] .tick:checked:after{color:#142c24}
+html[data-theme="dark"] .activity h3{border-color:#61463f}
+html[data-theme="dark"] .track{background:#354653}
+html[data-theme="dark"] :is(.alert,.food-festive){background:#352c25;border-color:#604a38}
+html[data-theme="dark"] :is(.alert b,.alert p,.food-festive){color:#f3c7a2}
+html[data-theme="dark"] .alert-icon{background:#a65a25;color:#fff}
+html[data-theme="dark"] :is(.story-cover,.food-noel){background:#101f2e;color:#fff}
+html[data-theme="dark"] .food-noel button{background:var(--night-button);color:var(--night-button-text)}
+html[data-theme="dark"] .food-noel button:hover{background:#ffc0a8}
+html[data-theme="dark"] .map-img{background:#e8e8e8;filter:brightness(.9)}
+html[data-theme="dark"] dialog::backdrop{background:#000a}
+html[data-theme="dark"] .icon-restauration:before{background:var(--white)}
+html[data-theme="dark"] .nav-button.active .icon-restauration:before{background:var(--accent-pale)}
+@media(max-width:760px){.topbar{padding:9px 10px}.top-actions{gap:4px}.theme-toggle{width:40px;min-height:40px}.pdf-full{display:none}.pdf-short{display:inline}.top-actions .primary,.top-actions .pdf-link{min-height:40px;padding:7px}.brand{gap:5px}.brand-mark{width:24px}}
+@media(max-width:360px){.brand-mark{display:none}.brand{font-size:1.24rem}.top-actions{gap:3px}.topbar{gap:5px}}
+@media(min-width:1261px) and (max-width:1380px){.topbar{flex-wrap:wrap;gap:8px;padding:10px 24px}.topbar nav{order:3;flex:1 0 100%;justify-content:center}.nav-button{padding:9px 15px}html{scroll-padding-top:130px}}
